@@ -1,0 +1,13 @@
+Here is a default Configuration
+```yaml
+# config-version (do not edit)
+config-version: 5
+
+# Supported values: "en", "de", etc.
+language: "en"
+
+# Gui Settings
+gui:
+  player:
+    title: "Quest Selection"
+```
